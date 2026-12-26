@@ -1,8 +1,8 @@
-# DepEnv — Depositional Environment Interpreter
+# DepEnv - Depositional Environment Interpreter
 
 **Live demo:** [depenv.netlify.app](https://depenv.netlify.app)
 
-A browser-based tool that interprets likely depositional environment from core/hand-sample sediment properties. Enter grain size, sorting, roundness, porosity type, and estimated porosity percentage — the tool reasons through depositional energy, transport distance, and reservoir quality to suggest a likely depositional setting.
+A browser-based tool that interprets likely depositional environment from core/hand-sample sediment properties. Enter grain size, sorting, roundness, porosity type, and estimated porosity percentage; the tool reasons through depositional energy, transport distance, and reservoir quality to suggest a likely depositional setting.
 
 Built at the intersection of petroleum geoscience and frontend engineering, as a teaching aid for people learning sedimentary interpretation
 Note: Not a replacement for hands-on petrographic analysis.
